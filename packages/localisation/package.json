@@ -26,8 +26,8 @@
   },
   "devDependencies": {
     "@types/jest": "^24.0.25",
-    "jest": "^24.9.0",
-    "ts-jest": "^24.3.0"
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15"
   },
   "directories": {
     "lib": "lib"
